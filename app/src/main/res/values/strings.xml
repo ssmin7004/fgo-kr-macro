@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">페그오 간단 매크로</string>
+    <string name="subtitle">오딜 콜 월광채굴장 · 시엘 + 빛코얀 2웨이브</string>
+    <string name="status_idle">대기 중</string>
+
+    <string name="action_start">시작</string>
+    <string name="action_stop">중지</string>
+    <string name="action_accessibility">1. 접근성 서비스 켜기</string>
+    <string name="action_capture">2. 화면 캡처 허용</string>
+    <string name="action_calibrate">3. 좌표 맞추기 (권장)</string>
+    <string name="action_diagnose">화면 인식 진단</string>
+    <string name="action_reset">좌표 초기화</string>
+
+    <string name="section_setup">준비</string>
+    <string name="section_party">파티</string>
+    <string name="section_order_change">오더 체인지</string>
+    <string name="section_phase2">3턴(2웨이브)</string>
+    <string name="section_loop">반복</string>
+
+    <string name="label_ciel">시엘 슬롯 (교체 후 전열)</string>
+    <string name="label_support">빛코얀 슬롯 (교체 후 전열)</string>
+    <string name="label_reserved">스킬 1을 남길 슬롯</string>
+    <string name="label_ally_skills">전열 아군 스킬도 시엘에게 사용</string>
+    <string name="label_order_change">전투 시작 시 오더 체인지 사용</string>
+    <string name="label_order_master">오더 체인지 마스터 스킬</string>
+    <string name="label_order_from">내보낼 전열 슬롯</string>
+    <string name="label_order_to">들여올 후열 슬롯</string>
+    <string name="label_command_seal">영주 체력 회복을 먼저 사용</string>
+    <string name="label_master_hp">HP 회복 마스터 스킬</string>
+    <string name="label_loop">반복 횟수 (0 = 무한)</string>
+    <string name="hint_loop">10</string>
+    <string name="label_stop_on_empty">스톰팟/AP 가 없으면 멈춤</string>
+
+    <string name="note_footer">이 앱은 화면을 읽어 정해진 순서대로 탭만 합니다. 결제·구매 창은 누르지 않고 멈춥니다. 게임 이용 약관과 기기 환경을 확인하고 사용하세요.</string>
+
+    <string name="calibration_preview_description">좌표를 맞출 게임 스크린샷</string>
+    <string name="calibration_load">스크린샷</string>
+    <string name="calibration_prev">이전</string>
+    <string name="calibration_skip">건너뛰기</string>
+    <string name="calibration_reset">초기화</string>
+    <string name="calibration_done">완료</string>
+
+    <string name="accessibility_service_label">페그오 간단 매크로</string>
+    <string name="accessibility_service_description">게임 화면을 읽고 정해진 순서대로 탭하기 위해 접근성 서비스를 사용합니다. 화면 내용을 수집하거나 외부로 보내지 않습니다.</string>
+
+    <string name="capture_channel_name">화면 캡처</string>
+    <string name="capture_channel_description">매크로가 게임 화면을 읽기 위해 화면을 캡처합니다.</string>
+    <string name="capture_notification_text">화면 캡처 준비됨</string>
+</resources>
