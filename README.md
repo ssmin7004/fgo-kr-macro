@@ -23,6 +23,12 @@ GitHub Actions 로도 자동 빌드됩니다.
 `main` 브랜치에 푸시하면 `.github/workflows/build-apk.yml` 이 돌고,
 Actions 아티팩트 **fgo-kr-simple-macro-debug** 에서 `app-debug.apk` 를 내려받을 수 있습니다.
 
+> **CI 켜기 (최초 1회)**
+> 이 저장소에는 워크플로 파일이 아직 `.github/workflows/` 에 없습니다(푸시에 사용한 GitHub App 권한 제한).
+> 저장소의 `ci/build-apk.yml` 내용을 그대로 복사해 GitHub 웹에서
+> `.github/workflows/build-apk.yml` 로 새 파일을 만들면 Actions 빌드가 켜집니다.
+> (또는 Pickle GitHub App 에 `Workflows` 권한을 주면 자동으로 올릴 수 있습니다.)
+
 ## 2. 설치 후 준비 (최초 1회)
 
 1. **접근성 서비스 켜기** — 앱의 `1. 접근성 서비스 켜기` → 설정 → 접근성 → `페그오 간단 매크로` 사용 설정
