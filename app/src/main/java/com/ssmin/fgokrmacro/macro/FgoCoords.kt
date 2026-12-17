@@ -86,8 +86,8 @@ object FgoCoords {
             add(
                 PointSpec(
                     portraitId(i),
-                    "전열 $i번 서번트",
-                    "전투 화면 왼쪽의 전열 $i번 서번트 아이콘",
+                    "전열 ${i}번 서번트",
+                    "전투 화면 왼쪽의 전열 ${i}번 서번트 아이콘",
                     PointF(62f, PORTRAIT_FRONT_Y[i - 1])
                 )
             )
@@ -96,8 +96,8 @@ object FgoCoords {
             add(
                 PointSpec(
                     portraitId(i),
-                    "후열 $i번 서번트",
-                    "오더 체인지 선택 화면의 후열 $i번 서번트 아이콘",
+                    "후열 ${i}번 서번트",
+                    "오더 체인지 선택 화면의 후열 ${i}번 서번트 아이콘",
                     PointF(PORTRAIT_BACK_X[i - 4], 1010f)
                 )
             )
@@ -107,7 +107,7 @@ object FgoCoords {
                 PointSpec(
                     skillId(i),
                     "서번트 스킬 $i",
-                    "전투 화면 왼쪽 아래의 스킬 $i번 버튼",
+                    "전투 화면 왼쪽 아래의 스킬 ${i}번 버튼",
                     SKILL_POS[i - 1]
                 )
             )
@@ -117,7 +117,7 @@ object FgoCoords {
                 PointSpec(
                     masterSkillId(i),
                     "마스터 스킬 $i",
-                    "화면 왼쪽 아래 마스터 스킬 $i번 아이콘",
+                    "화면 왼쪽 아래 마스터 스킬 ${i}번 아이콘",
                     MASTER_POS[i - 1]
                 )
             )
@@ -150,8 +150,8 @@ object FgoCoords {
             add(
                 PointSpec(
                     supportRowId(i),
-                    "서포트 $i번째 줄",
-                    "서포트 목록에서 위에서 $i번째 항목의 초상화 중앙",
+                    "서포트 ${i}번째 줄",
+                    "서포트 목록에서 위에서 ${i}번째 항목의 초상화 중앙",
                     PointF(760f, 300f + (i - 1) * 230f)
                 )
             )

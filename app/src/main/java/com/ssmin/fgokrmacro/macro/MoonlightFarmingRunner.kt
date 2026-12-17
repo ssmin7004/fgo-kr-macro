@@ -430,6 +430,9 @@ class MoonlightFarmingRunner(
 
     private suspend fun <T> readScreen(block: (Bitmap) -> T): T? {
         val bitmap = capture() ?: return null
+        // 화면 회전으로 캡처 크기가 바뀔 수 있으므로 매번 갱신합니다.
+        screenWidth = bitmap.width
+        screenHeight = bitmap.height
         return try {
             block(bitmap)
         } finally {

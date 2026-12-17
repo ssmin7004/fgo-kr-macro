@@ -123,11 +123,10 @@ class ScreenCaptureManager(private val context: Context) {
         val reader = imageReader ?: return null
         val attempts = retries.coerceAtLeast(1)
         for (attempt in 0 until attempts) {
-            var image: Image? = null
-            try {
-                image = reader.acquireLatestImage()
+            val image: Image? = try {
+                reader.acquireLatestImage()
             } catch (e: Exception) {
-                image = null
+                null
             }
             if (image != null) {
                 try {
